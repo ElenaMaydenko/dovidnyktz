@@ -12,6 +12,7 @@ https://www.inclusion.gob.es/web/migraciones/modelos-generales
 | EX-10_arraigo_circunstancias-excepcionales_editable.pdf | Autorización de residencia por circunstancias excepcionales | Осілість / Arraigo |
 | EX-25_menores-extranjeros_editable.pdf | Autorización de residencia temporal y desplazamiento temporal de menores extranjeros | Діти |
 | EX-17_TIE_editable.pdf | Solicitud de Tarjeta de Identidad de Extranjero (TIE) | Після позитивного рішення — запис на TIE |
+| Declaracion-escolarizacion_editable.pdf | Declaración del cumplimiento de la obligación de escolarización de menores a cargo en España (розділ «Modelos de comunicaciones», завантажено 2026-12-22) | Діти — подається разом з EX-25 |
 
 ## Таси (Modelo 790)
 
