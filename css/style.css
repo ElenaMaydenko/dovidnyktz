@@ -355,3 +355,32 @@ pre.tpl{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1
   .tiles-grid.small{grid-template-columns:1fr;}
   .hero-caption h1{font-size:1.3em;}
 }
+
+/* ===== Жовті плитки «Крок 1/2» з трьома кнопками всередині (головна) ===== */
+.tiles-grid.small{max-width:880px;}
+.tile-split:hover{transform:none;box-shadow:0 3px 10px rgba(28,43,74,0.08);}
+.sub-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px;}
+.sub-tile{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  background:rgba(255,255,255,0.6);
+  border:1px solid rgba(28,43,74,0.2);
+  border-radius:10px;
+  padding:12px 6px;
+  min-height:88px;
+  text-align:center;
+  text-decoration:none;
+  color:var(--navy);
+  font-family:Arial,sans-serif;
+  font-weight:bold;
+  font-size:0.86em;
+  line-height:1.25;
+  transition:transform .18s, background .18s, color .18s, box-shadow .18s;
+}
+.sub-tile .sub-ico{font-size:1.6em;line-height:1;}
+.sub-tile .sub-note{font-weight:normal;font-size:0.85em;opacity:0.8;}
+.sub-tile:hover{background:var(--navy);color:#fff;transform:translateY(-3px);box-shadow:0 6px 14px rgba(28,43,74,0.3);}
+.sub-tile.soon{border-style:dashed;}
+@media (max-width: 420px){
+  .sub-tiles{grid-template-columns:1fr;}
+  .sub-tile{flex-direction:row;min-height:0;justify-content:flex-start;gap:10px;padding:10px 14px;}
+}
